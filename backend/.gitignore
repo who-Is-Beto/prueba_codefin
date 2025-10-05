@@ -1,0 +1,11 @@
+node_modules
+.env
+coverage
+npm-debug.log
+pids
+*.pid
+*.seed
+logs
+*.log
+data/
+dist/
